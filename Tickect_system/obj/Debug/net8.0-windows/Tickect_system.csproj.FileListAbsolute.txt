@@ -1,0 +1,34 @@
+D:\C# lesson\Tickect_system\Tickect_system\bin\Debug\net8.0-windows\Tickect_system.exe
+D:\C# lesson\Tickect_system\Tickect_system\bin\Debug\net8.0-windows\Tickect_system.deps.json
+D:\C# lesson\Tickect_system\Tickect_system\bin\Debug\net8.0-windows\Tickect_system.runtimeconfig.json
+D:\C# lesson\Tickect_system\Tickect_system\bin\Debug\net8.0-windows\Tickect_system.dll
+D:\C# lesson\Tickect_system\Tickect_system\bin\Debug\net8.0-windows\Tickect_system.pdb
+D:\C# lesson\Tickect_system\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.Form1.resources
+D:\C# lesson\Tickect_system\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.csproj.GenerateResource.cache
+D:\C# lesson\Tickect_system\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# lesson\Tickect_system\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.AssemblyInfoInputs.cache
+D:\C# lesson\Tickect_system\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.AssemblyInfo.cs
+D:\C# lesson\Tickect_system\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.csproj.CoreCompileInputs.cache
+D:\C# lesson\Tickect_system\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.dll
+D:\C# lesson\Tickect_system\Tickect_system\obj\Debug\net8.0-windows\refint\Tickect_system.dll
+D:\C# lesson\Tickect_system\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.pdb
+D:\C# lesson\Tickect_system\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.genruntimeconfig.cache
+D:\C# lesson\Tickect_system\Tickect_system\obj\Debug\net8.0-windows\ref\Tickect_system.dll
+D:\C# lesson\Tickect_system\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.Properties.Resources.resources
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\bin\Debug\net8.0-windows\Tickect_system.exe
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\bin\Debug\net8.0-windows\Tickect_system.deps.json
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\bin\Debug\net8.0-windows\Tickect_system.runtimeconfig.json
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\bin\Debug\net8.0-windows\Tickect_system.dll
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\bin\Debug\net8.0-windows\Tickect_system.pdb
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.Form1.resources
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.Properties.Resources.resources
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.csproj.GenerateResource.cache
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.GeneratedMSBuildEditorConfig.editorconfig
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.AssemblyInfoInputs.cache
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.AssemblyInfo.cs
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.csproj.CoreCompileInputs.cache
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.dll
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\obj\Debug\net8.0-windows\refint\Tickect_system.dll
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.pdb
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\obj\Debug\net8.0-windows\Tickect_system.genruntimeconfig.cache
+D:\VisualStudio\Travel_ticket_exercise-main\Tickect_system\obj\Debug\net8.0-windows\ref\Tickect_system.dll
